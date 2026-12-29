@@ -11,7 +11,7 @@
         {
           "version": "2026-04-08",
           "config": {
-            "webhook_url": "https://raw.githubusercontent.com/sogefish/ucp-profile-test/main/hooks/april"
+            "webhook_url": "https://obscure-doodle-qvw65g7v559cv4w-8000.app.github.dev/webhook"
           }
         }
       ]

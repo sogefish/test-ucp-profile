@@ -5,13 +5,13 @@
         {
           "version": "2026-08-25",
           "config": {
-            "webhook_url": "https://raw.githubusercontent.com/sogefish/ucp-profile-test/main/hooks/august"
+            "webhook_url": "https://staging-shoppingdataintegration.sandbox.googleapis.com/v1/webhooks/partners/chewy.net/events/order"
           }
         },
         {
           "version": "2026-04-08",
           "config": {
-            "webhook_url": "https://obscure-doodle-qvw65g7v559cv4w-8000.app.github.dev/webhook"
+            "webhook_url": "https://staging-shoppingdataintegration.sandbox.googleapis.com/v1/webhooks/partners/chewy.net/events/order"
           }
         }
       ]
